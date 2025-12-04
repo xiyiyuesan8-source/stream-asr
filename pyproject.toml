@@ -8,10 +8,23 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "grpcio (>=1.76.0,<2.0.0)",
+    "grpcio-tools (>=1.76.0,<2.0.0)",
+    "tqdm (>=4.67.1,<5.0.0)",
+    "sounddevice (>=0.5.3,<0.6.0)",
+    "numpy (<2.3)",
+    "soundfile (>=0.13.1,<0.14.0)",
+    "mypy-protobuf (>=3.7.0,<4.0.0)",
+    "cffi (>=2.0.0,<3.0.0)"
 ]
 
 [tool.poetry]
 packages = [{include = "stream_asr", from = "src"}]
+
+[[tool.poetry.source]]
+name = "tuna"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+priority = "primary"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
