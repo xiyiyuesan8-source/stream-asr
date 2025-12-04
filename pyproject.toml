@@ -1,0 +1,18 @@
+[project]
+name = "stream-asr"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Yukino 落纷",email = "xiyiyuesan8@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "stream_asr", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
